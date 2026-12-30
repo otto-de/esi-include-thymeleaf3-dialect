@@ -35,6 +35,9 @@ When property `esiinclude-thymeleaf-dialect.dialect-enabled` is `true`, esi-incl
 
 # 3. Release Notes
 
+## Version 2.5.0
+* update to spring 4.2.1
+
 ## Version 2.4.0
 * Build with gradle 9 / java 25 toolchain (compiled for java 21 compatibility)
 * Update to spring boot 4.1.1 / spring framework 7
